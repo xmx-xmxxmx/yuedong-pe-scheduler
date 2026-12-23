@@ -1,0 +1,17 @@
+{
+  "name": "yuedong-pe-scheduler",
+  "version": "1.0.0",
+  "description": "跃动排课：面向中小学的体育活动课程编排软件（零依赖、可离线运行）",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test",
+    "reset": "node server/reset.js"
+  }
+}
